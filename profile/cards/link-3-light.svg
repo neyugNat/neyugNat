@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="300" height="88" viewBox="0 0 300 88" role="img" aria-label="Kho mã">
+<title>Kho mã</title><style>
+@font-face{font-family:JB;src:url(data:font/woff2;base64,d09GMgABAAAAAAQ8ABAAAAAACBAAAAPhAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGh4bHhxKBmA/U1RBVDYAXBEICoR8hBsLFgABNgIkAygEIAWEHAcgDAcbfwZRlDBKN9kXBzaR4QtdGMWy1zoWrjSLsXEeK3dHY96tWK6cGKb+LKb4NR7+2Y953/sfUU0comgSayTxaJ3mjVJoW10UPX2hLZSFwpJZMKf3JRSmrIAHqJaqIckgfwbWoZL1I8TB7WQRhxwoJFQ/jv16A98QUWkito+5JJpKJSTuEt7/Zbawz8bU/rUsAS0pU1Wnq4BAtpJRAQlVJRCFAZ4ntUyY6blNSblh7IKWeLFAPSCESoHAL6FWvwZadTm5QUEJ/wENvHFrUtm163j2UGvGUMl5vMMokHEqA6iGSmysKvOAKQyy5DOgw87+OIG12AGSGqZo4Z9huwHfofwzf98Kij/RGga9fD+BnMxXDMsKoVqiHWFc6ibVYAIuRnSIV0iFkNEMCJAo0C4t0C5jEzSqlioNO2Zw+f7/QPYnft2QPr3kQKAE8uL/nzrU/ibtoBY/gFfUPwol//9xQ8rYOdzSRFRNgMd8IynCSphIJAkLxxGYKZg+osonQlDlJabnYvjpiTAeIIUR1qy4D2E8IYTpEVRc9AhDEFGrrPMwV95W+a4hRfxErPIOm9ZCWR1aaJ6DyfH08RGhyok9DwAhpehOMUEQFTeptE5C5MQbwDgl6AD2gseZ9GBhAh9gNLpnf34efqZeRAQqrv1eE63IVs2ymejV4uoupwhneC8GJ4R5+2WExrbra8Tqadb4ZnF4FoRHJWUnhuRlJQiaWke6KIeauphpubSqfauolwF73S1kyLwufTycAuLTIzNzY43S9PSLTSLAVCXeTei/roq6tp6LdbzS28xE09DCy24ydVS6VUxsRHosZFRmJERly0CTwznJ0DTOgTq4Euh1dklMke0ZKPGaZKN+U2rWZ2Q4Z0ZN50HzxMzRRt/RwNHKzMyRSBr9zIocST4JRwlZSUlZeAAfhFWygf3ZfNyIT9JDXs8MUwtyan98zQ96hNykFCrVVGgGFv534qINIWfK4rO3yrG8Vq8F5uIX/LydGVCOf73+97H/u8p0pL9RKUHwDyzluwbSD/cAMf21uQd/TXvh4PfgArbhCN7+EvCEUBvv4fmSm+K0QqLWrbQoa/DZXyII074EqdEbQWGF0Vw2Cyr0OuNXmtJLC+p1QmjC137tZiXs8rlEnkNM5DDJ7qlMOgM7omKCiMjkiZ3yeXwT11Quk8DnUNxRRWKm+t2ONVNrFhZq/+07ItifEq4m0yUcomiQucOFd6qXfIFX0WGCHWvmjrfjpgBqDdN5L0Q4aFHJQ70HkiBo8EWdDuszMBaI7ZmZ0ZmNEjUomZIvuNNsgW5nVxAYSDPF+581EBLf5692ZTMAAA==) format("woff2")}
+text{font-family:JB,"DejaVu Sans Mono",monospace}
+#still:target *{animation:none!important}
+@media (prefers-reduced-motion:no-preference){
+.in,.flip,.drop,.spark,.draw,.pop{transform-box:fill-box;transform-origin:center;animation:appear 12s ease-in-out infinite both}
+.flip{animation-name:flip}.drop{animation-name:drop}.spark{animation-name:spark}.draw{animation-name:draw;transform-origin:top}.pop{animation-name:pop}
+@keyframes appear{0%,94%,100%{opacity:0;transform:translateY(6px)}5%,88%{opacity:1;transform:none}}
+@keyframes flip{0%,94%,100%{opacity:0;transform:scaleX(0)}6%,88%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%,94%,100%{opacity:0;transform:translateY(-18px)}4%,88%{opacity:1;transform:none}}
+@keyframes spark{0%,94%,100%{opacity:0;fill:#ba0e13}3%,18%{opacity:1;fill:#e1141a}23%{opacity:1;fill:#ff7166}29%,88%{opacity:1;fill:#e1141a}}
+@keyframes draw{0%,95%,100%{transform:scaleY(0)}14%,88%{transform:scaleY(1)}}
+@keyframes pop{0%,94%,100%{opacity:0;transform:scale(.32)}4%,88%{opacity:1;transform:scale(1)}}
+}
+</style><rect x="1" y="1" width="298" height="86" rx="19" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/><g class="flip" style="animation-delay:-9.26s"><g transform="translate(78 27) scale(1.4166666666666667)"><path d="M5 3H20V21H5Q2 21 2 18V6Q2 3 5 3Z M2 18Q2 15 5 15H20 M7 3V11L10 9L13 11V3" stroke="#ba0e13" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g><text x="127" y="53" fill="#1E0B0C" font-size="26" text-anchor="start">Kho mã</text></g></svg>

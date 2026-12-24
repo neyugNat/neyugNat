@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="300" height="88" viewBox="0 0 300 88" role="img" aria-label="Patchstack">
+<title>Patchstack</title><style>
+@font-face{font-family:JB;src:url(data:font/woff2;base64,d09GMgABAAAAAASEABAAAAAACDgAAAQrAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxKBmA/U1RBVDYAXBEICoVAhFELFAABNgIkAxQEIAWEHAcgDAcbnwZRlDBKPNkXB9mQiTV8CEWnY1Qa0dT1miev20vxLioR0mL8ZBF8Cf7/f+23z32jbxD1SCS7hMKilC91fqOEHzJiIdK1sog0/H9z6leorVQCdEpAodVq2ZGHQCdACrzn28ZXPK085N/eXREFEbSWYNtRErYF3hZwoAHA337/A8TCzv/Csolr6ked/3mTPL3x0/8iEoeRLTKRpgYb7nxWIOMJDowHChvGLmiJL4JADQAwRhyJxETA6+EPrVttK9gKAP8CEPBGpJI1FDuexcbBsRlSTdUoA1tkvILAnEwPR7tNkMfZSQl7IAmsnNcuNQqBIWWK5c9cXgC4t4kN038muKb4Aeh7tcJmk8AAJZGEgRYIjJDdB88QwOmlGUVOiHHEogEABMCAAy3kBFooLALqJExkk4YObwTrIgsYP+GOOGy/vbaFwDOirnpwLLAJzJh3aJoHgifRWTex/x3SXhLo5ZDg5upNlFnFbKZkMnlvLqtYUdmC/d5aCypbSabyG5y/8sZWa4dyMCw/vdjUTkrk81tQeq2RZCojdd0VbfjgB5y/A0rvSeVjEDGZsjBjl0Qv6el2ZcVoZbJTcUA6u3A7hsFUH9nznOTeRUvucO2WRVVThffewHOEr2e0ra8U1+YW5LwyC6DUy0qEcIKwBpxlTrvjQ29T2F37BpVjZ0ZJAEpniPMmSu5797NG6fci5bJ1pcXZespVLghYuYArLMhQF+ZzC+BXuqftrGsc7hjYkhI7kBy3vEGwrZnd1as36tpnClo3dV5PeUSHujwzvnxT9HTk5EJISstnpGUOFm0szhwQJeWGOVTWzeIH/m4Zz7mNGS8yUrbEM1n3HAqNkngJ8YFSSX11abOG9oyIA+l8cso8rhtaJHFT7zpp2VnbC/4r1v/o/QntSV53ZHppohjrFBWX/C+47+iJMrtuh9bKqjp9iy6yizYoS8TIWxGRCYuDA3INFXb9Dl211Y18BwW+rq21JmAX3bWP7bNQS4Ca20lh5Ilavt7N7Ov1KbCg7X/KfGFS7MM9ioT+6KiLqb0JvZ7Mze2Jd+giP5JA9jkBAAIwThG+bPXtAafcf7bOvQHw+KG6F4BH6eHjM+fPFJzJRTQQMQDC73EEfwPxy7q81i+Uh7o1ylatUYtKic6BQBrnjLuEqvtljgGvQE5jClzzOeFlziXe1KnyzgJ+NGjmQ13quciM0DxBjTYI1qP+tRvAYNuEMRrjqjAaoyidDgbUEB5TzYApJtCgxhnVmTBuQoIWBmOoYhNG6bUzEBhR9d1gqRKlSpGiLl6OasVypgSbtxsiGqUhDLIHc+Hg5hITJs0hHCYaLFWyEwzWWgAM/UwXbCQE0WEGuqHBIiKM8iYInczRUwaZyUxltiRJhtDGSiKtRDoXPC1pgVmTriASQ86U9p9UgGSeq7/gBQ==) format("woff2")}
+text{font-family:JB,"DejaVu Sans Mono",monospace}
+#still:target *{animation:none!important}
+@media (prefers-reduced-motion:no-preference){
+.in,.flip,.drop,.spark,.draw,.pop{transform-box:fill-box;transform-origin:center;animation:appear 12s ease-in-out infinite both}
+.flip{animation-name:flip}.drop{animation-name:drop}.spark{animation-name:spark}.draw{animation-name:draw;transform-origin:top}.pop{animation-name:pop}
+@keyframes appear{0%,94%,100%{opacity:0;transform:translateY(6px)}5%,88%{opacity:1;transform:none}}
+@keyframes flip{0%,94%,100%{opacity:0;transform:scaleX(0)}6%,88%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%,94%,100%{opacity:0;transform:translateY(-18px)}4%,88%{opacity:1;transform:none}}
+@keyframes spark{0%,94%,100%{opacity:0;fill:#FF5A5E}3%,18%{opacity:1;fill:#e1141a}23%{opacity:1;fill:#ffb8ad}29%,88%{opacity:1;fill:#e1141a}}
+@keyframes draw{0%,95%,100%{transform:scaleY(0)}14%,88%{transform:scaleY(1)}}
+@keyframes pop{0%,94%,100%{opacity:0;transform:scale(.32)}4%,88%{opacity:1;transform:scale(1)}}
+}
+</style><rect x="1" y="1" width="298" height="86" rx="19" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/><g class="flip" style="animation-delay:-9.38s"><g transform="translate(47 27) scale(1.4166666666666667)"><path d="M12 2L21 6V12Q20 19 12 22Q4 19 3 12V6Z M8 12L11 15L16 9" stroke="#FF5A5E" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g><text x="96" y="53" fill="#FBF3EC" font-size="26" text-anchor="start">Patchstack</text></g></svg>

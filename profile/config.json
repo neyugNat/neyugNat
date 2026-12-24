@@ -1,0 +1,105 @@
+{
+  "username": "neyugNat",
+  "name": "Nguyễn Quang Tấn",
+  "shortName": "neyugNat",
+  "role": "Blue Team",
+  "location": "Hải Dương, Việt Nam",
+  "accent": "#e1141a",
+  "avatar": {
+    "file": "avatar.json",
+    "crop": 1,
+    "background": "auto"
+  },
+  "about": [
+    [
+      "Hiện tại",
+      "Blue Team · Phân tích và giám sát an ninh mạng"
+    ],
+    [
+      "11/11/2026",
+      "Công bố CVE-2026-119512 cho Newsletters"
+    ],
+    [
+      "06/11/2026",
+      "Công bố CVE-2026-119506 cho Frontend Admin"
+    ],
+    [
+      "30/10/2026",
+      "Công bố hai CVE cho GIFTiT và VikRentCar"
+    ],
+    [
+      "05/07/2025",
+      "Tham gia GitHub với tên @neyugNat"
+    ]
+  ],
+  "stack": [
+    "Python",
+    "C++",
+    "WordPress",
+    "Flask",
+    "Docker",
+    "Git",
+    "PowerShell",
+    "GitHub"
+  ],
+  "projects": [
+    {
+      "id": "CVE-2026-119512",
+      "name": "Newsletters",
+      "type": "PHP Object Injection",
+      "fix": "4.18.3",
+      "score": "8.8",
+      "date": "11/11/2026",
+      "url": "https://patchstack.com/database/wordpress/plugin/newsletters-lite/vulnerability/wordpress-newsletters-plugin-4-18-2-php-object-injection-vulnerability"
+    },
+    {
+      "id": "CVE-2026-119506",
+      "name": "Frontend Admin by DynamiApps",
+      "type": "Leo thang đặc quyền",
+      "fix": "3.30.2",
+      "score": "9.1",
+      "date": "06/11/2026",
+      "url": "https://patchstack.com/database/wordpress/plugin/acf-frontend-form-element/vulnerability/wordpress-frontend-admin-by-dynamiapps-plugin-3-30-1-privilege-escalation-vulnerability"
+    },
+    {
+      "id": "CVE-2026-52710",
+      "name": "GIFTiT for WooCommerce",
+      "type": "Chèn nội dung",
+      "fix": "4.6",
+      "score": "5.3",
+      "date": "30/10/2026",
+      "url": "https://patchstack.com/database/wordpress/plugin/ithemeland-free-gifts-for-woo/vulnerability/wordpress-giftit-8211-free-gifts-for-woocommerce-plugin-4-5-content-injection-vulnerability"
+    },
+    {
+      "id": "CVE-2026-28160",
+      "name": "VikRentCar",
+      "type": "Cross-site scripting (XSS)",
+      "fix": "1.4.11",
+      "score": "7.1",
+      "date": "30/10/2026",
+      "url": "https://patchstack.com/database/wordpress/plugin/vikrentcar/vulnerability/wordpress-vikrentcar-plugin-1-4-10-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    }
+  ],
+  "links": [
+    [
+      "GitHub",
+      "https://github.com/neyugNat",
+      "github"
+    ],
+    [
+      "Patchstack",
+      "https://patchstack.com/database/researchers/29659c42-cb9d-4aaa-9245-7b86520256fb",
+      "shield"
+    ],
+    [
+      "Kho mã",
+      "https://github.com/neyugNat?tab=repositories",
+      "book"
+    ],
+    [
+      "Đã gắn sao",
+      "https://github.com/neyugNat?tab=stars",
+      "star"
+    ]
+  ]
+}

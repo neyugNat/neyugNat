@@ -1,0 +1,6 @@
+node_modules/
+profile/data/
+preview.html
+.env
+.env.*
+.DS_Store
