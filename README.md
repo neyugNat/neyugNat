@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile/cards/still/stats-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/still/stats-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub. 9 commit, 0 PR, 2 issue, 3 sao, 5 repo"></picture>
+  <picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile/cards/still/stats-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/still/stats-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub. 10 commit, 0 PR, 2 issue, 3 sao, 5 repo"></picture>
   <picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile/cards/still/languages-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/still/languages-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Tỷ lệ mã nguồn theo dung lượng. Python 77.5%, HTML 20.3%, C++ 0.9%, CSS 0.8%, PowerShell 0.5%, Batchfile 0.1%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile/cards/still/activity-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/still/activity-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Lịch đóng góp từ 21/12/2025 đến 24/12/2026. 17 lượt, chuỗi hiện tại 1 ngày, dài nhất 2 ngày."></picture>
+  <picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile/cards/still/activity-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/still/activity-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Lịch đóng góp từ 21/12/2025 đến 24/12/2026. 18 lượt, chuỗi hiện tại 1 ngày, dài nhất 2 ngày."></picture>
 </p>
 
 <p align="center">
