@@ -1,5 +1,6 @@
 import { writeFile } from 'node:fs/promises'
 import { esc } from './svg.mjs'
+import {fixedLabel,scoreLabel} from './reports.mjs'
 
 export async function publish(cfg,rows,files){
   const path=(id,mode)=>'profile/cards/'+id+'-'+mode+'.svg'
@@ -21,8 +22,8 @@ export async function publish(cfg,rows,files){
     }).join('\n\n')
   }
   const detail='Commit, PR và issue tính theo lịch đóng góp trong năm qua. Số sao và số kho mã tính trên các repo công khai do tôi sở hữu, trừ bản fork. Tỷ lệ ngôn ngữ dựa trên dung lượng mã, không tính repo hồ sơ.'
-  const reports=cfg.projects.map(c=>`<li><a href="${esc(c.url)}">${esc(c.id)}</a> · ${esc(c.name)} · ${esc(c.type)} · CVSS ${esc(c.score)} · Đã vá ở bản ${esc(c.fix)}.</li>`).join('\n')
-  const more=`<details><summary>Báo cáo CVE dạng văn bản</summary>\n<ul>\n${reports}\n</ul>\n</details>\n\n<details><summary>Cách tính số liệu</summary>\n<p>${detail}</p>\n</details>`
+  const reports=cfg.reports.map(c=>`<li><a href="${esc(c.url)}">${esc(c.id)}</a> · ${esc(c.date)} · ${esc(c.name)} · ${esc(c.type)} · ${esc(scoreLabel(c))} · ${esc(fixedLabel(c))}.</li>`).join('\n')
+  const more=`<details><summary>Tất cả báo cáo CVE trên Patchstack (${cfg.reports.length})</summary>\n<ul>\n${reports}\n</ul>\n</details>\n\n<details><summary>Cách tính số liệu</summary>\n<p>${detail}</p>\n</details>`
   const readme='<!-- Tạo từ profile/config.json bằng npm run render. -->\n\n'+markup(false)+'\n\n'+more+'\n'
   await writeFile('README.md',readme)
   const html=`<!doctype html>

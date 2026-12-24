@@ -8,12 +8,15 @@
   },
   "scripts": {
     "fetch": "node profile/fetch.mjs",
+    "patchstack": "node profile/patchstack.mjs",
+    "test": "node --test profile/patchstack.test.mjs",
     "render": "node profile/render.mjs",
     "check": "node profile/check.mjs",
-    "build": "npm run fetch && npm run render && npm run check"
+    "build": "npm run fetch && npm run patchstack && npm run render && npm run check"
   },
   "dependencies": {
     "@expo-google-fonts/jetbrains-mono": "0.4.1",
+    "cheerio": "1.2.0",
     "fast-xml-parser": "5.12.1",
     "sharp": "0.34.5",
     "simple-icons": "16.41.0",

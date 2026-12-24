@@ -4,9 +4,13 @@ import { portrait,wordmark } from './grid.mjs'
 import { drawPortrait } from './portrait.mjs'
 import { canvas,esc,seq,rect,anim,icon,palette } from './svg.mjs'
 import { publish } from './publish.mjs'
+import { readReports,reportLimit,releaseNotes,fixedLabel,scoreLabel } from './reports.mjs'
 
 const json=async file=>JSON.parse(await readFile('profile/'+file,'utf8'))
 const cfg=await json('config.json')
+cfg.reports=await readReports()
+cfg.projects=cfg.reports.slice(0,reportLimit)
+cfg.about.splice(1,0,...releaseNotes(cfg.reports))
 const data=await json('data/github.json').catch(e=>{if(e.code!=='ENOENT')throw e;return null})
 if(data && cfg.username!==data.username)throw Error('Refresh data for the new username before rendering.')
 const face=await portrait(cfg.avatar), word=wordmark(cfg.shortName)
@@ -182,14 +186,14 @@ for(const mode of ['dark','light']){
     seq(21,i=>anim(tile(894+i*17,43,13,L[1+i%4]),i*1.1,'pop')))
   for(const [i,project] of cfg.projects.entries()){
     if(i%2===0)row()
-    const {id,name,type,fix,date,score,url}=project
-    const label=id+' · '+name+' · '+type+'. CVSS '+score+'. Đã vá ở bản '+fix+'. Patchstack, '+date
+    const {id,name,type,date,url}=project
+    const label=id+' · '+name+' · '+type+'. '+scoreLabel(project)+'. '+fixedLabel(project)+'. Patchstack, '+date
     await card('cve-'+(i+1),630,257,label,({text})=>{
       let s=anim(tile(29,34,17,red)+text(60,52,id,28,fg,'start',360),i*3)
-      s+=rect(442,20,158,44,L[0],9)+text(521,50,'CVSS '+score,23,hot,'middle')
+      s+=rect(442,20,158,44,L[0],9)+text(521,50,scoreLabel(project),23,hot,'middle',148)
       s+=anim(text(29,104,name,26,fg,'start',574)+text(29,145,type,23,faint,'start',570),4+i*3)
       s+=rect(29,171,570,2,edge,1)
-      s+=anim(text(29,220,'Đã vá ở '+fix,21,hot)+text(540,220,date,20,faint,'end'),8+i*3)
+      s+=anim(text(29,220,fixedLabel(project),21,hot,'start',357)+text(540,220,date,20,faint,'end'),8+i*3)
       s+='<path d="M570 221l21-21m-17 0h17v17" stroke="'+hot+'" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
       return s
     },url)
