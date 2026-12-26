@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile/cards/still/activity-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/still/activity-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Lịch đóng góp từ 21/12/2025 đến 25/12/2026. 18 lượt, chuỗi hiện tại 0 ngày, dài nhất 2 ngày."></picture>
+  <picture><source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile/cards/still/activity-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/still/activity-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-dark.svg"><img src="profile/cards/activity-light.svg" width="100%" alt="Lịch đóng góp từ 21/12/2025 đến 26/12/2026. 18 lượt, chuỗi hiện tại 0 ngày, dài nhất 2 ngày."></picture>
 </p>
 
 <p align="center">
